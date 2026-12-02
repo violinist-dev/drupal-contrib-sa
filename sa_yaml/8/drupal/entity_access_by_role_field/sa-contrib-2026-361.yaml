@@ -1,0 +1,6 @@
+link: 'https://www.drupal.org/sa-contrib-2026-361'
+title: 'Entity Access by Role Field - Moderately critical - Access bypass - SA-CONTRIB-2026-361'
+branches:
+    2.0.x: { time: '2026-12-02 12:00:00', versions: ['>=2.0.0', '<2.0.7'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/entity_access_by_role_field'

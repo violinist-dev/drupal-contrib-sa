@@ -1,0 +1,6 @@
+link: 'https://www.drupal.org/sa-contrib-2026-381'
+title: 'Geofield Map - Moderately critical - Cross-site scripting - SA-CONTRIB-2026-381'
+branches:
+    11.1.x: { time: '2026-12-02 12:00:00', versions: ['>=11.0.0', '<11.1.10'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/geofield_map'
