@@ -1,0 +1,6 @@
+link: 'https://www.drupal.org/sa-contrib-2026-382'
+title: 'Commerce Checkout URL - Moderately critical - Information disclosure - SA-CONTRIB-2026-382'
+branches:
+    2.1.x: { time: '2026-12-02 12:00:00', versions: ['>=2.0.0', '<2.1.1'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/commerce_checkout_url'

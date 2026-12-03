@@ -1,0 +1,7 @@
+link: 'https://www.drupal.org/sa-contrib-2026-347'
+title: 'SAML Authentication - Critical - Access bypass - SA-CONTRIB-2026-347'
+branches:
+    3.16.x: { time: '2026-12-02 12:00:00', versions: ['>=3.0.0', '<3.16.0'] }
+    3.17.x: { time: '2026-12-02 12:00:00', versions: ['>=3.0.0', '<3.17.0'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/samlauth'

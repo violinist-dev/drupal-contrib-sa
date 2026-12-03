@@ -1,0 +1,6 @@
+link: 'https://www.drupal.org/sa-contrib-2026-364'
+title: 'Two Factor Authentication - TFA / Passwordless Login - Moderately critical - Access bypass - SA-CONTRIB-2026-364'
+branches:
+    5.5.x: { time: '2026-12-02 12:00:00', versions: ['>=5.0.0', '<5.5.3'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/miniorange_2fa'

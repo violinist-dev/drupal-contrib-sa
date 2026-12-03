@@ -1,0 +1,6 @@
+link: 'https://www.drupal.org/sa-contrib-2026-359'
+title: 'Database Export UI - Critical - Information disclosure - SA-CONTRIB-2026-359'
+branches:
+    1.0.x: { time: '2026-12-02 12:00:00', versions: ['>=1.0.0', '<1.0.6'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/db_export_ui'

@@ -1,0 +1,6 @@
+link: 'https://www.drupal.org/sa-contrib-2026-380'
+title: 'Simple password policy - Critical - Password request check bypass - SA-CONTRIB-2026-380'
+branches:
+    1.1.x: { time: '2026-12-02 12:00:00', versions: ['>=1.0.0', '<1.1.5'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/simple_password_policy'
