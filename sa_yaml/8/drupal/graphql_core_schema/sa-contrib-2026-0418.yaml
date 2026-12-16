@@ -1,0 +1,6 @@
+link: 'https://www.drupal.org/sa-contrib-2026-0418'
+title: 'GraphQL Core Schema - Moderately critical - Information disclosure - SA-CONTRIB-2026-0418'
+branches:
+    1.0.x: { time: '2026-12-16 12:00:00', versions: ['>=1.0.0', '<1.0.32'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/graphql_core_schema'
