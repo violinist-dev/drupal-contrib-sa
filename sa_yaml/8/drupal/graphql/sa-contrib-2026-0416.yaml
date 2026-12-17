@@ -1,0 +1,8 @@
+link: 'https://www.drupal.org/sa-contrib-2026-0416'
+title: 'GraphQL - Less critical - Access bypass - SA-CONTRIB-2026-0416'
+branches:
+    5.3.x: { time: '2026-12-16 12:00:00', versions: ['>=5.0.0', '<5.3.0'] }
+    4.16.x: { time: '2026-12-16 12:00:00', versions: ['>=4.0.0', '<4.16.0'] }
+    3.10.x: { time: '2026-12-16 12:00:00', versions: ['>=3.0.0', '<3.10.0'] }
+composer-repository: 'https://packages.drupal.org/8'
+reference: 'composer://drupal/graphql'
