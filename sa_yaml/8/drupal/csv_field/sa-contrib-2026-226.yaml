@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-226'
+link: 'https://classic.drupal.org/sa-contrib-2026-226'
 title: 'CSV Field - Moderately critical - Cross site Scripting - SA-CONTRIB-2026-226'
 branches:
     3.0.x: { time: '2026-10-21 12:00:00', versions: ['>=3.0.0', '<3.0.7'] }

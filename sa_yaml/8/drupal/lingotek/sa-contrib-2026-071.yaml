@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-071'
+link: 'https://classic.drupal.org/sa-contrib-2026-071'
 title: 'Ray Enterprise Translation - Moderately critical - Cross site request forgery - SA-CONTRIB-2026-071'
 branches:
     11.0.x: { time: '2026-07-08 12:00:00', versions: ['>=11.0.0', '<11.0.4'] }

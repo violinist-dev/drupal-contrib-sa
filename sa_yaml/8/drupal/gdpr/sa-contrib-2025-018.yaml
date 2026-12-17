@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-018'
+link: 'https://classic.drupal.org/sa-contrib-2025-018'
 title: 'General Data Protection Regulation - Moderately critical - Cross Site Request Forgery - SA-CONTRIB-2025-018'
 branches:
     3.0.x: { time: '2025-02-26 12:00:00', versions: ['>=3.0.0', '<3.0.1'] }

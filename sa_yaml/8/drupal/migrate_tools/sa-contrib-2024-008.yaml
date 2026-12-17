@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2024-008'
+link: 'https://classic.drupal.org/sa-contrib-2024-008'
 title: 'Migrate Tools - Moderately critical - Cross Site Request Forgery - SA-CONTRIB-2024-008'
 branches:
     6.0.x: { time: '2024-02-07 12:00:00', versions: ['>=6.0.0', '<6.0.3'] }

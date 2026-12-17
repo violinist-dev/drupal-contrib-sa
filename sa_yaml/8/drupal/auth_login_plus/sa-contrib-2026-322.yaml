@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-322'
+link: 'https://classic.drupal.org/sa-contrib-2026-322'
 title: 'Authenticator Login Plus (2FA) - Moderately critical - Authentication bypass - SA-CONTRIB-2026-322'
 branches:
     1.0.x: { time: '2026-11-11 12:00:00', versions: ['>=1.0.0', '<1.0.3'] }

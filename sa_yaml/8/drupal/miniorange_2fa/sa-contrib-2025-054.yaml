@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-054'
+link: 'https://classic.drupal.org/sa-contrib-2025-054'
 title: 'Enterprise MFA - TFA for Drupal - Critical - Cross Site Request Forgery - SA-CONTRIB-2025-054'
 branches:
     5.2.x: { time: '2025-05-07 12:00:00', versions: ['>=5.0.0', '<5.2.0'] }

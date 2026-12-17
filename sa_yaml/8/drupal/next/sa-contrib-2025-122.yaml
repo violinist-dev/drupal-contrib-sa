@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-122'
+link: 'https://classic.drupal.org/sa-contrib-2025-122'
 title: 'Next.js - Critical - Access bypass - SA-CONTRIB-2025-122'
 branches:
     2.0.x: { time: '2025-12-03 12:00:00', versions: ['>=2.0.0', '<2.0.1'] }

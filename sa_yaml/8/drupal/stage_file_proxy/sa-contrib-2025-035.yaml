@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-035'
+link: 'https://classic.drupal.org/sa-contrib-2025-035'
 title: 'Stage File Proxy - Moderately critical - Denial of Service - SA-CONTRIB-2025-035'
 branches:
     3.1.x: { time: '2025-04-16 12:00:00', versions: ['>=3.0.0', '<3.1.5'] }

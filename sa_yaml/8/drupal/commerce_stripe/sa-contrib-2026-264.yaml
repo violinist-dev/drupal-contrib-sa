@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-264'
+link: 'https://classic.drupal.org/sa-contrib-2026-264'
 title: 'Commerce Stripe - Moderately critical - Improper verification of cryptographic signature - SA-CONTRIB-2026-264'
 branches:
     2.2.x: { time: '2026-10-28 12:00:00', versions: ['>=2.0.0', '<2.2.3'] }
