@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2019-004'
+link: 'https://classic.drupal.org/sa-contrib-2019-004'
 title: 'Preview Link - Moderately critical - Access bypass - SA-CONTRIB-2019-004'
 branches:
     1.1.x: { time: '2019-01-23 12:00:00', versions: ['>=1.0.0', '<1.1.0'] }

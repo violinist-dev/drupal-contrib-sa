@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2019-051'
+link: 'https://classic.drupal.org/sa-contrib-2019-051'
 title: 'TableField - Moderately critical - Access bypass and Cross Site Scripting - SA-CONTRIB-2019-051'
 branches:
     2.8.x: { time: '2019-05-29 12:00:00', versions: ['>=2.0.0', '<2.8.0'] }

@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-287'
+link: 'https://classic.drupal.org/sa-contrib-2026-287'
 title: 'OpenID Connect Client - Moderately critical - Improper authentication - SA-CONTRIB-2026-287'
 branches:
     2.3.x: { time: '2026-10-28 12:00:00', versions: ['>=2.0.0', '<2.3.1'] }

@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-0416'
+link: 'https://classic.drupal.org/sa-contrib-2026-0416'
 title: 'GraphQL - Less critical - Access bypass - SA-CONTRIB-2026-0416'
 branches:
     5.3.x: { time: '2026-12-16 12:00:00', versions: ['>=5.0.0', '<5.3.0'] }

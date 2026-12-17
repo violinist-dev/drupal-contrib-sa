@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2023-001'
+link: 'https://classic.drupal.org/sa-contrib-2023-001'
 title: 'Private Taxonomy Terms - Moderately critical - Access bypass - SA-CONTRIB-2023-001'
 branches:
     2.6.x: { time: '2023-01-11 12:00:00', versions: ['>=2.0.0', '<2.6.0'] }

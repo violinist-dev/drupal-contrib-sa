@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2024-029'
+link: 'https://classic.drupal.org/sa-contrib-2024-029'
 title: 'Opigno Learning path - Critical - Arbitrary PHP code execution - SA-CONTRIB-2024-029'
 branches:
     3.1.x: { time: '2024-08-07 12:00:00', versions: ['>=3.0.0', '<3.1.2'] }
