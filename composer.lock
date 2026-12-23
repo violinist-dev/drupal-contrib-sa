@@ -3261,12 +3261,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/FriendsOfPHP/security-advisories.git",
-                "reference": "31cdbfd3e7be84cea7edd90fb9b20ba208f0923b"
+                "reference": "3c80aa386e766329a098633f3cc799f1a6de6d82"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/FriendsOfPHP/security-advisories/zipball/31cdbfd3e7be84cea7edd90fb9b20ba208f0923b",
-                "reference": "31cdbfd3e7be84cea7edd90fb9b20ba208f0923b",
+                "url": "https://api.github.com/repos/FriendsOfPHP/security-advisories/zipball/3c80aa386e766329a098633f3cc799f1a6de6d82",
+                "reference": "3c80aa386e766329a098633f3cc799f1a6de6d82",
                 "shasum": ""
             },
             "require-dev": {
@@ -3292,8 +3292,8 @@
                 "issues": "https://github.com/FriendsOfPHP/security-advisories/issues",
                 "source": "https://github.com/FriendsOfPHP/security-advisories/tree/master"
             },
-            "time": "2026-12-02T07:42:49+00:00",
-            "published-time": "2026-12-02T07:42:54+00:00"
+            "time": "2026-12-21T08:40:22+00:00",
+            "published-time": "2026-12-21T08:40:27+00:00"
         },
         {
             "name": "symfony/filesystem",
