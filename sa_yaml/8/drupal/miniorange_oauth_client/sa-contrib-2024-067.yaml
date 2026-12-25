@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2024-067'
+link: 'https://classic.drupal.org/sa-contrib-2024-067'
 title: 'OAuth Client & OpenID Connect SSO | OAuth/OIDC Login - Critical - Cross Site Scripting - SA-CONTRIB-2024-067'
 branches:
     3.44.x: { time: '2024-12-04 12:00:00', versions: ['>=3.0.0', '<3.44.0'] }

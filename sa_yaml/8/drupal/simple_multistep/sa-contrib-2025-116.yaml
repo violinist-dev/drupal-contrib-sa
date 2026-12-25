@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-116'
+link: 'https://classic.drupal.org/sa-contrib-2025-116'
 title: 'Simple multi step form - Moderately critical - Cross-site Scripting - SA-CONTRIB-2025-116'
 branches:
     2.1.x: { time: '2025-11-05 12:00:00', versions: ['>=2.0.0', '<2.1.0'] }

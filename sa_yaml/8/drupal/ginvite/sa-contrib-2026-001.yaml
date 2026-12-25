@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-001'
+link: 'https://classic.drupal.org/sa-contrib-2026-001'
 title: 'Group invite - Moderately critical - Access bypass - SA-CONTRIB-2026-001'
 branches:
     2.3.x: { time: '2026-01-14 12:00:00', versions: ['>=2.0.0', '<2.3.9'] }

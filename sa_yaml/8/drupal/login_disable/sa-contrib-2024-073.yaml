@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2024-073'
+link: 'https://classic.drupal.org/sa-contrib-2024-073'
 title: 'Login Disable - Critical - Access bypass - SA-CONTRIB-2024-073'
 branches:
     2.1.x: { time: '2024-12-11 12:00:00', versions: ['>=2.0.0', '<2.1.1'] }

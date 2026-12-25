@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-077'
+link: 'https://classic.drupal.org/sa-contrib-2025-077'
 title: 'Toc.js - Moderately critical - Cross-site Scripting - SA-CONTRIB-2025-077'
 branches:
     3.2.x: { time: '2025-06-25 12:00:00', versions: ['>=3.0.0', '<3.2.1'] }

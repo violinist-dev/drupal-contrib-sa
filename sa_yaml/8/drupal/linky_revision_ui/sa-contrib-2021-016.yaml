@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2021-016'
+link: 'https://classic.drupal.org/sa-contrib-2021-016'
 title: 'Linky Revision UI - Moderately critical - Access bypass - SA-CONTRIB-2021-016'
 branches:
     2.127.x: { time: '2021-06-16 12:00:00', versions: ['>=2.0.0', '<2.127.1'] }

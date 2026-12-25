@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2019-063'
+link: 'https://classic.drupal.org/sa-contrib-2019-063'
 title: 'External Links Filter - Moderately critical - Open Redirect Vulnerability - SA-CONTRIB-2019-063'
 branches:
     3.1.x: { time: '2019-08-14 12:00:00', versions: ['>=3.0.0', '<3.1.0'] }

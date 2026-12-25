@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-020'
+link: 'https://classic.drupal.org/sa-contrib-2025-020'
 title: 'OAuth2 Server - Moderately critical - Access bypass - SA-CONTRIB-2025-020'
 branches:
     2.1.x: { time: '2025-02-26 12:00:00', versions: ['>=2.0.0', '<2.1.0'] }

@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-005'
+link: 'https://classic.drupal.org/sa-contrib-2026-005'
 title: 'Microsoft Entra ID SSO Login - Critical - Access bypass - SA-CONTRIB-2026-005'
 branches:
     2.0.x: { time: '2026-01-14 12:00:00', versions: ['>=2.0.0', '<2.0.0'] }

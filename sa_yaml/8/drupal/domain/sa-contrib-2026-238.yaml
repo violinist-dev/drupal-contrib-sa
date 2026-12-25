@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-238'
+link: 'https://classic.drupal.org/sa-contrib-2026-238'
 title: 'Domain - Moderately critical - Access bypass - SA-CONTRIB-2026-238'
 branches:
     3.0.x: { time: '2026-10-21 12:00:00', versions: ['>=3.0.0', '<3.0.2'] }
