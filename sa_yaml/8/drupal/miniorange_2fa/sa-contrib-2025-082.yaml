@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-082'
+link: 'https://classic.drupal.org/sa-contrib-2025-082'
 title: 'Enterprise MFA - TFA for Drupal - Critical - Access bypass - SA-CONTRIB-2025-082'
 branches:
     5.2.x: { time: '2025-06-25 12:00:00', versions: ['>=5.0.0', '<5.2.1'] }

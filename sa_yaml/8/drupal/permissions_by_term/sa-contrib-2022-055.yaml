@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2022-055'
+link: 'https://classic.drupal.org/sa-contrib-2022-055'
 title: 'Permissions by Term - Moderately critical - Access bypass - SA-CONTRIB-2022-055'
 branches:
     3.1.x: { time: '2022-09-07 12:00:00', versions: ['>=3.0.0', '<3.1.19'] }

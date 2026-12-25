@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2019-050'
+link: 'https://classic.drupal.org/sa-contrib-2019-050'
 title: 'Menu Item Extras - Moderately critical - Cross Site Request Forgery - SA-CONTRIB-2019-050'
 branches:
     2.5.x: { time: '2019-05-22 12:00:00', versions: ['>=2.0.0', '<2.5.0'] }

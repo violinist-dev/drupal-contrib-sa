@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-104'
+link: 'https://classic.drupal.org/sa-contrib-2026-104'
 title: 'Blazy - Less critical - Access bypass - SA-CONTRIB-2026-104'
 branches:
     3.0.x: { time: '2026-08-26 12:00:00', versions: ['>=3.0.0', '<3.0.18'] }

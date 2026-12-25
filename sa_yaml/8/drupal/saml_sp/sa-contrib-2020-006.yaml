@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2020-006'
+link: 'https://classic.drupal.org/sa-contrib-2020-006'
 title: 'SAML Service Provider - Critical - Access bypass - SA-CONTRIB-2020-006'
 branches:
     3.7.x: { time: '2020-03-11 12:00:00', versions: ['>=3.0.0', '<3.7.0'] }

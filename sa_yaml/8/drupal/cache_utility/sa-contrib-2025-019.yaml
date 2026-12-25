@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2025-019'
+link: 'https://classic.drupal.org/sa-contrib-2025-019'
 title: 'Cache Utility - Moderately critical - Cross Site Request Forgery - SA-CONTRIB-2025-019'
 branches:
     1.2.x: { time: '2025-02-26 12:00:00', versions: ['>=1.0.0', '<1.2.1'] }

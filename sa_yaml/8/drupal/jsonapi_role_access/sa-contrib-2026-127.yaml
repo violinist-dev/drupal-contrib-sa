@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2026-127'
+link: 'https://classic.drupal.org/sa-contrib-2026-127'
 title: 'Jsonapi Role Access  - Critical - Access bypass - SA-CONTRIB-2026-127'
 branches:
     2.0.x: { time: '2026-09-02 12:00:00', versions: ['>=2.0.0', '<2.0.2'] }

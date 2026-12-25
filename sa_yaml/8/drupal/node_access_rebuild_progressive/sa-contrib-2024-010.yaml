@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2024-010'
+link: 'https://classic.drupal.org/sa-contrib-2024-010'
 title: 'Node Access Rebuild Progressive - Less critical - Access bypass - SA-CONTRIB-2024-010'
 branches:
     2.0.x: { time: '2024-02-21 12:00:00', versions: ['>=2.0.0', '<2.0.2'] }

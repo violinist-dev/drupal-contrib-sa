@@ -1,4 +1,4 @@
-link: 'https://www.drupal.org/sa-contrib-2021-006'
+link: 'https://classic.drupal.org/sa-contrib-2021-006'
 title: 'SAML Authentication - Moderately critical - Access bypass - SA-CONTRIB-2021-006'
 branches:
     3.1.x: { time: '2021-04-28 12:00:00', versions: ['>=3.0.0', '<3.1.0'] }
